@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-07T08:38:19Z",
+  "generated": "2026-11-21T10:23:26Z",
   "image": "qbittorrent",
   "tags": {
     "pkg": {
       "app_version": "5.2.4_1",
       "arch": "amd64",
-      "generated": "2026-11-07T08:36:08Z",
+      "generated": "2026-11-21T10:21:35Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -347,7 +347,7 @@
               "GPLv2"
             ],
             "name": "dbus",
-            "version": "1.16.2_4,1"
+            "version": "1.16.4,1"
           },
           {
             "licenses": [
@@ -951,7 +951,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.8.4"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -1015,7 +1015,7 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
@@ -1234,7 +1234,7 @@
     "pkg-latest": {
       "app_version": "5.3.0",
       "arch": "amd64",
-      "generated": "2026-11-07T08:33:57Z",
+      "generated": "2026-11-21T10:20:29Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1569,7 +1569,7 @@
               "GPLv2"
             ],
             "name": "dbus",
-            "version": "1.16.2_4,1"
+            "version": "1.16.4,1"
           },
           {
             "licenses": [
@@ -1745,7 +1745,7 @@
               "ZLIB"
             ],
             "name": "jpeg-turbo",
-            "version": "3.1.4.1"
+            "version": "3.2.1"
           },
           {
             "licenses": [
@@ -1766,14 +1766,14 @@
               "MIT"
             ],
             "name": "lcms2",
-            "version": "2.19.1"
+            "version": "2.20"
           },
           {
             "licenses": [
               "APACHE20"
             ],
             "name": "lerc",
-            "version": "4.2.0"
+            "version": "4.3.0"
           },
           {
             "licenses": [
@@ -2013,7 +2013,7 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.11.1,1"
           },
           {
             "licenses": [
@@ -2161,7 +2161,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.0"
+            "version": "2.9.2"
           },
           {
             "licenses": [
@@ -2225,7 +2225,7 @@
               "PSFL"
             ],
             "name": "python312",
-            "version": "3.12.15"
+            "version": "3.12.16"
           },
           {
             "licenses": [
@@ -2281,7 +2281,7 @@
               "APACHE20"
             ],
             "name": "vulkan-loader",
-            "version": "1.4.365"
+            "version": "1.4.368"
           },
           {
             "licenses": [
