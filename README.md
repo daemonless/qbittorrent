@@ -18,13 +18,8 @@ Fast, stable BitTorrent client with a feature-rich web UI. Supports DHT, PEX, en
 | **Source** | [https://github.com/qbittorrent/qBittorrent](https://github.com/qbittorrent/qBittorrent) |
 | **Website** | [https://www.qbittorrent.org/](https://www.qbittorrent.org/) |
 
-## Version Tags
-| Tag | Description | Best For |
-| :--- | :--- | :--- |
-| `latest` / `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
-| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
-
 ## Prerequisites
+
 Before deploying, ensure your host environment is ready. See the [Quick Start Guide](https://daemonless.io/guides/quick-start) for host setup instructions.
 
 ## Deployment
@@ -129,6 +124,14 @@ Save the files above, then run `appjail-director up`.
 >
 > To avoid exposing ports, just remove the `expose` option in your `appjail-director.yml` or from your command-line arguments.
 
+### Fjord
+
+Install and manage **qBittorrent** on FreeBSD with [fjord](https://fjord.daemonless.io):
+
+```bash
+fjord install qbittorrent
+```
+
 ### Bastille
 
 > [!WARNING]
@@ -185,6 +188,12 @@ Open `http://<server>:8080` from another machine (the server's own browser can't
 | `8080` | TCP | Web UI |
 | `6881` | TCP | BitTorrent peer connections (TCP/UDP) |
 | `6881` | UDP | BitTorrent peer connections (TCP/UDP) |
+
+## Version Tags
+| Tag | Description | Best For |
+| :--- | :--- | :--- |
+| `latest` / `pkg` | **FreeBSD Quarterly**. Uses stable, tested packages. | Most users — recommended. |
+| `pkg-latest` | **FreeBSD Latest**. Rolling package updates. | Staying current. |
 
 **Architectures:** amd64
 **User:** `bsd` (UID/GID via PUID/PGID, defaults to 1000:1000)
