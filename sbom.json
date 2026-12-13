@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T00:19:18Z",
+  "generated": "2026-12-13T23:06:40Z",
   "image": "qbittorrent",
   "tags": {
     "pkg": {
@@ -1241,9 +1241,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "5.3.1_1",
+      "app_version": "5.3.1_3",
       "arch": "amd64",
-      "generated": "2026-12-11T00:18:30Z",
+      "generated": "2026-12-13T23:05:47Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1727,11 +1727,10 @@
           },
           {
             "licenses": [
-              "MIT",
-              "GPLv2+"
+              "GPL-2.0-or-later"
             ],
             "name": "hwdata",
-            "version": "0.413,1"
+            "version": "0.414,1"
           },
           {
             "licenses": [
@@ -2100,7 +2099,7 @@
               "MIT"
             ],
             "name": "libxkbcommon",
-            "version": "1.13.2_1"
+            "version": "1.13.3"
           },
           {
             "licenses": [
@@ -2149,7 +2148,7 @@
               "LGPL21+"
             ],
             "name": "pango",
-            "version": "1.58.2_1"
+            "version": "1.59.0"
           },
           {
             "licenses": [
@@ -2253,10 +2252,17 @@
           },
           {
             "licenses": [
+              "PSFL"
+            ],
+            "name": "python313",
+            "version": "3.13.18_1"
+          },
+          {
+            "licenses": [
               "GPLv2+"
             ],
             "name": "qbittorrent-nox",
-            "version": "5.3.1_1"
+            "version": "5.3.1_3"
           },
           {
             "licenses": [
@@ -2376,7 +2382,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.6.0"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -2421,7 +2427,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 159,
+        "freebsd": 160,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -2429,7 +2435,7 @@
         "python": 6,
         "ruby": 0,
         "rust": 0,
-        "total": 165
+        "total": 166
       }
     }
   }
