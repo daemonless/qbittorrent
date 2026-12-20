@@ -13,8 +13,10 @@ fi
 PUID="${PUID:-1000}"
 PGID="${PGID:-1000}"
 
-mkdir -p /config/qBittorrent/config
-chown -R bsd:bsd /config /downloads
+mkdir -p /config/qBittorrent/config /downloads 2>/dev/null || true
+if [ "$(id -u)" = 0 ]; then
+    chown -R bsd:bsd /config
+fi
 
 # qBittorrent with --profile=/config uses /config/qBittorrent/config/qBittorrent.conf
 CONF=/config/qBittorrent/config/qBittorrent.conf
@@ -28,7 +30,9 @@ Session\Port=${TORRENTING_PORT}
 [Preferences]
 WebUI\Port=${WEBUI_PORT}
 EOF
-    chown bsd:bsd "${CONF}"
+    if [ "$(id -u)" = 0 ]; then
+        chown bsd:bsd "${CONF}"
+    fi
     echo "[qbittorrent] Created ${CONF} with base settings"
 fi
 
@@ -81,4 +85,8 @@ if [ -n "${WEBUI_PASSWORD}" ]; then
     sed -i '' "/^\[Preferences\]/a\\
 WebUI\\\\Password_PBKDF2=\"@ByteArray(${SALT_B64}:${KEY_B64})\"" "${CONF}"
     echo "[qbittorrent] Password set"
+fi
+
+if [ "$(id -u)" = 0 ]; then
+    chown bsd:bsd "${CONF}"
 fi
