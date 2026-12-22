@@ -1,12 +1,11 @@
 build:
   pkg_name: qbittorrent-nox
   variants:
-    - tag: pkg
-      containerfile: Containerfile.pkg
-      aliases: ["latest"]
-      default: true
     - tag: pkg-latest
       containerfile: Containerfile.pkg
+      # qbittorrent-nox / libtorrent-rasterbar dropped out of FreeBSD 15 quarterly; alias pkg and latest until quarterly catches up.
+      aliases: ["pkg", "latest"]
+      default: true
       args:
         BASE_VERSION: "15-latest"
 
