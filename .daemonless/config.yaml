@@ -1,4 +1,7 @@
 build:
+  architectures:
+    - amd64
+    - aarch64
   pkg_name: qbittorrent-nox
   variants:
     - tag: pkg-latest
