@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-22T08:53:56Z",
+  "generated": "2026-12-24T10:40:24Z",
   "image": "qbittorrent",
   "tags": {
-    "pkg-latest": {
+    "pkg-latest-amd64": {
       "app_version": "5.3.1_3",
       "arch": "amd64",
-      "generated": "2026-12-22T08:53:04Z",
+      "generated": "2026-12-24T10:39:16Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
