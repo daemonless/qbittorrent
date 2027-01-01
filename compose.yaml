@@ -3,7 +3,7 @@ name: qbittorrent
 x-daemonless:
   title: "qBittorrent"
   icon: ":simple-qbittorrent:"
-  category: "Downloaders"
+  category: "Media Automation"
   description: "Fast, stable BitTorrent client with a feature-rich web UI. Supports DHT, PEX, encryption, magnet links, RSS, IP filtering, and remote management."
   upstream_url: "https://github.com/qbittorrent/qBittorrent"
   web_url: "https://www.qbittorrent.org/"
